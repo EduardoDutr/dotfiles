@@ -1,0 +1,2 @@
+# dotfiles
+Configurações do arch
