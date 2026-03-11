@@ -1,0 +1,162 @@
+/* =============================================================================
+   Waybar — tema minimalista escuro
+   ============================================================================= */
+
+/* --- Variáveis --- */
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 12px;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* --- Barra principal --- */
+window#waybar {
+  background-color: rgba(17, 17, 27, 0.90);  /* Catppuccin Mocha base */
+  color: #cdd6f4;
+  border-bottom: 1px solid rgba(137, 180, 250, 0.12);
+}
+
+/* --- Layout geral dos módulos --- */
+.modules-left,
+.modules-center,
+.modules-right {
+  margin: 0 4px;
+}
+
+/* Espaçamento padrão entre módulos */
+.modules-right > widget:last-child > * {
+  margin-right: 6px;
+}
+
+/* --- Estilo base de cada módulo --- */
+#taskbar,
+#clock,
+#pulseaudio {
+  padding: 0 10px;
+  color: #cdd6f4;
+}
+
+/* ── Taskbar ──────────────────────────────────────────────────────────────── */
+#taskbar {
+  background: transparent;
+}
+
+#taskbar button {
+  padding: 2px 5px;
+  margin: 3px 1px;
+  border-radius: 4px;
+  background: transparent;
+  color: #6c7086;
+  transition: background 0.15s ease, color 0.15s ease;
+  min-width: 0;
+}
+
+#taskbar button:hover {
+  background: rgba(137, 180, 250, 0.10);
+  color: #cdd6f4;
+}
+
+#taskbar button.active {
+  background: rgba(137, 180, 250, 0.15);
+  color: #89b4fa;
+}
+
+#taskbar button.minimized {
+  color: #585b70;
+}
+
+/* ── Relógio / Calendário ─────────────────────────────────────────────────── */
+#clock {
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: #cdd6f4;
+}
+
+#clock:hover {
+  color: #89b4fa;
+}
+
+/* Calendário (tooltip) */
+tooltip {
+  background: rgba(17, 17, 27, 0.96);
+  border: 1px solid rgba(137, 180, 250, 0.18);
+  border-radius: 8px;
+  padding: 8px;
+  color: #cdd6f4;
+}
+
+tooltip label {
+  color: #cdd6f4;
+}
+
+/* ── Volume ───────────────────────────────────────────────────────────────── */
+#pulseaudio {
+  color: #a6e3a1;
+}
+
+#pulseaudio.muted {
+  color: #585b70;
+}
+
+/* Microfone (instância nomeada) */
+#pulseaudio.microphone {
+  color: #89dceb;
+  padding-left: 4px;
+}
+
+#pulseaudio.microphone.source-muted {
+  color: #585b70;
+}
+
+/* Separador visual entre volume e microfone 
+#pulseaudio.microphone::before {
+  content: "│";
+  margin-right: 8px;
+  color: rgba(137, 180, 250, 0.18);
+}
+*/
+
+/* ── Taskbar (wlr) ────────────────────────────────────────────────────────── */
+#taskbar {
+  background: transparent;
+}
+
+#taskbar button {
+  padding: 2px 5px;
+  margin: 3px 1px;
+  border-radius: 4px;
+  background: transparent;
+  color: #6c7086;
+  transition: background 0.15s ease, color 0.15s ease;
+  min-width: 0;
+}
+
+#taskbar button:hover {
+  background: rgba(137, 180, 250, 0.10);
+  color: #cdd6f4;
+}
+
+#taskbar button.active {
+  background: rgba(137, 180, 250, 0.15);
+  color: #89b4fa;
+}
+
+#taskbar button.minimized {
+  color: #585b70;
+}
+
+/* ── Botão de energia ─────────────────────────────────────────────────────── */
+#custom-power {
+  padding: 0 12px 0 10px;
+  color: #585b70;
+  font-size: 14px;
+  transition: color 0.15s ease;
+}
+
+#custom-power:hover {
+  color: #f38ba8;
+}
